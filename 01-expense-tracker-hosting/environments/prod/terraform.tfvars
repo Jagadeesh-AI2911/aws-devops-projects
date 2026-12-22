@@ -1,0 +1,9 @@
+environment                = "prod"
+vpc_cidr                   = "10.40.0.0/16"
+az_count                   = 2
+single_nat_gateway         = false
+instance_type              = "t3.small"
+min_size                   = 2
+desired_capacity           = 3
+max_size                   = 6
+enable_deletion_protection = true
